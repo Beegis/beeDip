@@ -1,0 +1,16 @@
+[general]
+name=beeDip
+qgisMinimumVersion=3.40
+description=Acquisition and display of orientation measurements (bedding, faults, lineations) with point layers, data sheets and tables.
+version=0.3.3
+author=Mauro De Donatis
+email=
+about=beeDip creates point layers in the project folder (.qgz) to record bedding (bed_attitude) and fault (fault_data) measurements with geological symbology scaled to the map, photos and attached files. Includes data sheet, lasso table and eraser. "orientation" layer coming soon.
+tracker=
+repository=
+tags=geology,structural geology,dip,strike,attitude,field data
+homepage=
+category=Plugins
+icon=icons/bed_attitude.svg
+experimental=True
+deprecated=False
