@@ -1,5 +1,7 @@
 # beeDip
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25480866.svg)](https://doi.org/10.5281/zenodo.25480866)
+
 **Field measurements of bedding and faults as QGIS point layers** – part of [BeeGis](https://beegis.it), a free suite of QGIS plugins for geological field mapping.
 
 beeDip records orientation measurements (bedding and faults) in QGIS point layers stored next to the project (.qgz), drawn with geological symbols scaled to the map. Each measurement has a data sheet with photos and attached files; a lasso table and an eraser help to review and edit the data.
@@ -19,7 +21,11 @@ More details are in [`beeDip/README.md`](beeDip/README.md) where available.
 [beeRock](https://github.com/Beegis/beeRock) · [beeDip](https://github.com/Beegis/beeDip) · [beePic](https://github.com/Beegis/beePic) · [beeBook](https://github.com/Beegis/beeBook) · [beeHand](https://github.com/Beegis/beeHand)
 
 ## How to cite
-If you use beeDip in your work, please cite the software archive on Zenodo (see the DOI badge, added with the first release) and the BeeGis article (in preparation). Citation details are in [`CITATION.cff`](CITATION.cff); on GitHub use *Cite this repository*.
+If you use beeDip in your work, please cite the software archive on Zenodo and the BeeGis article (in preparation):
+
+> De Donatis, M. (2026). *beeDip* (version 0.3.3) [QGIS plugin]. Zenodo. https://doi.org/10.5281/zenodo.25480867
+
+The DOI https://doi.org/10.5281/zenodo.25480866 always points to the latest version. Citation details are in [`CITATION.cff`](CITATION.cff); on GitHub use *Cite this repository*.
 
 ## Bug reports and ideas
 Please open an [issue](https://github.com/Beegis/beeDip/issues) or write to info@beegis.it.
